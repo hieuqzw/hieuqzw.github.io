@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hương Vị Việt - Tinh Hoa Ẩm Thực</title>
+    <style>
+        :root {
+            --primary-color: #e67e22;
+            --text-color: #2c3e50;
+            --bg-color: #f9f9f9;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+        }
+
+        /* Header & Nav */
+        header {
+            background: white;
+            padding: 2rem 1rem;
+            text-align: center;
+            border-bottom: 3px solid var(--primary-color);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            color: #333;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            background: #fff;
+            padding: 1rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            color: var(--text-color);
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        nav a:hover { color: var(--primary-color); }
+
+        /* Content */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .hero h2 { font-size: 2rem; color: #333; }
+        .hero p { color: #7f8c8d; max-width: 600px; margin: auto; }
+
+        /* Food Grid */
+        .food-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .food-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+            text-align: center;
+            border-bottom: 4px solid transparent;
+        }
+
+        .food-card:hover {
+            transform: translateY(-10px);
+            border-bottom: 4px solid var(--primary-color);
+        }
+
+        .food-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .food-info { padding: 20px; }
+        .food-info h3 { margin-top: 0; color: #e67e22; }
+        .rating { color: #f1c40f; margin-bottom: 10px; }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: white;
+            margin-top: 60px;
+            border-top: 1px solid #eee;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>HƯƠNG VỊ VIỆT</h1>
+        <p>Hành trình khám phá tinh hoa ẩm thực ba miền</p>
+    </header>
+
+    <nav>
+        <a href="#">Trang chủ</a>
+        <a href="#">Thực đơn</a>
+        <a href="#">Về chúng tôi</a>
+        <a href="#">Liên hệ</a>
+    </nav>
+
+    <div class="container">
+        <section class="hero">
+            <h2>Món Ăn Nổi Bật</h2>
+            <p>Thưởng thức hương vị truyền thống được chế biến từ những nguyên liệu tươi ngon nhất.</p>
+        </section>
+
+        <div class="food-grid">
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?q=80&w=1000&auto=format&fit=crop" alt="Phở Bò">
+                <div class="food-info">
+                    <div class="rating">★★★★★</div>
+                    <h3>Phở Bò Hà Nội</h3>
+                    <p>Nước dùng thanh ngọt từ xương ống, hòa quyện cùng gừng nướng và thảo mộc.</p>
+                    <small>© 2024 Hương Vị Việt</small>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1600335895229-6e75511892c8?q=80&w=1000&auto=format&fit=crop" alt="Bánh Mì">
+                <div class="food-info">
+                    <div class="rating">★★★★★</div>
+                    <h3>Bánh Mì Sài Gòn</h3>
+                    <p>Vỏ bánh giòn tan, nhân pate gan béo ngậy cùng thịt nguội và đồ chua tươi mát.</p>
+                    <small>© 2024 Hương Vị Việt</small>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1624300629298-e9de39c13be5?q=80&w=1000&auto=format&fit=crop" alt="Bún Bò Huế">
+                <div class="food-info">
+                    <div class="rating">★★★★★</div>
+                    <h3>Bún Bò Huế</h3>
+                    <p>Vị cay nồng đặc trưng của sả ớt, đậm đà mắm ruốc cùng sợi bún to đặc trưng.</p>
+                    <small>© 2024 Hương Vị Việt</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2024 Hương Vị Việt. Tất cả bản quyền được bảo lưu.</p>
+    </footer>
+
+</body>
+</html>
